@@ -1,0 +1,10 @@
+.godot/
+*.translation
+export_presets.cfg
+*.keystore
+*.jks
+*.p12
+*.mobileprovision
+.DS_Store
+Thumbs.db
+*.log
